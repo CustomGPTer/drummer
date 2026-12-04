@@ -1,13 +1,9 @@
-Drummer 1.0.3: a full check-over, with fixes and polish.
+Drummer 1.0.4: easier kit editing.
 
-- Rudiments now match the standard 40: corrected stickings, accents and rhythms for the single stroke four, fifteen stroke roll, drag taps, single dragadiddle, drag paradiddles and ratamacues.
-- Darbuka, cajón and frame drum rhythms now sit exactly on the beat (maqsum, baladi, saidi, wahda, rumba, bendir), and the bulerías accents fall on 3, 6, 8, 10 and 12.
-- Fixed the gallop, the bossa nova clave and the 6/8 bell pattern; bongo parts never ask for both drums at once.
-- Fills now land on a crash when the beat comes back round.
-- Quick runs on the note highway no longer merge into one bar.
-- The top bar fits phones held sideways: buttons show just their icons when space is tight.
-- The home card's text no longer runs under the play button.
-- A clear message if the microphone is refused for Real kit mode.
+- In Edit kit, hold a piece to pick it up, then drag it where you want it.
+- A picked-up piece shows a handle: drag the handle, or pinch with two fingers, to resize it.
+- A quick tap opens the piece's settings (tuning, volume, pan and more), without moving it.
+- Brushing past a piece no longer moves it by accident.
 
 Installs over the earlier version and keeps everything.
 
