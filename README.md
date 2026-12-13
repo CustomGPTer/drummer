@@ -10,7 +10,47 @@
 
 ## About Drummer
 
-Learn the drums on your Android phone or tablet: studio-recorded drum kits, bongos, congas, cajón, darbuka, steel pan and drum machines, with 191 lessons from your first beat to double kick, a note highway and real drum notation, 13 songs with a backing band, and play-along to your own music with the drums taken out on the phone. Record in four layers, make beats, plug in an electronic kit over USB or Bluetooth MIDI, and practise with the metronome, trainers and games.
+Drummer is a drum kit, a drum teacher and a practice room in one: 15 real recorded kits from studio drums to bongos and cajón, 191 lessons, songs with a band, and play-along to your own music with the drums taken out on the phone. It has no internet access at all.
+
+### Kits and percussion
+
+- **15 kits:** Studio, Vintage, Rock, Pop, Funk, Jazz brushes and Metal kits, 808 and 909-style drum machines, bongos and congas, cajón, darbuka and frame drums, timbales and Latin percussion, steel pan and orchestral percussion.
+- **Played like the real thing:** A firmer touch plays louder, with different strokes on rims, bells and edges, a hi-hat pedal, cymbal chokes and a double kick.
+- **Kit builder:** Move, resize, add and remove pieces, retune and damp each one, and save your own kits.
+- **Pads view:** Big square pads for fast finger drumming, with left-handed layouts.
+- **Low-latency sound:** A native audio engine built for the quickest response your phone can give.
+
+### Learning
+
+- **191 lessons in 20 courses:** Getting started, the 40 rudiments, rock, pop, funk, blues, jazz, Latin, reggae, hip-hop, metal, soul, odd times and fills, plus bongos, congas, cajón, darbuka and frame drum.
+- **Highway or notation:** Follow falling notes, or read real drum notation.
+- **Play, Wait, Listen and Real kit:** Play at speed, let the lesson wait for you, hear it played first, or play a real kit and let the microphone mark your timing.
+- **Timing you can trust:** Every hit is scored against the beat, with your phone's delay calibrated out.
+- **13 songs with a band:** Whole songs with bass, keys and guitar, from intro to final crash.
+- **Tempo trainer:** Starts slower and speeds up as you get it right.
+
+### Playing along
+
+- **Your own music:** Add any song on your phone, and the drums are taken out on the phone, so you can play them yourself.
+- **Tempo found for you:** The beats per minute and the first beat are worked out to within a few milliseconds, so the click lines up with the song, and you can fine-tune them.
+- **Loop and mix:** Loop any part, turn the original drums down or off, and add a click that follows the song.
+- **Six free tracks:** Royalty-free tracks by Kevin MacLeod, ready to play along to straight away.
+
+### Recording and making beats
+
+- **Four-layer recorder:** Record yourself over a click, then add up to three more layers and tidy the timing.
+- **Beat maker:** A 16 or 32-step grid on any kit, with accents and ghost notes, four patterns and a song chain.
+- **Export:** Save as MIDI, WAV or M4A, or share it.
+- **MIDI kits and files:** Plug in an electronic drum kit over USB or Bluetooth MIDI, and import drum MIDI files as lessons.
+
+### Practice tools
+
+- **Metronome:** Tap tempo, beats in a bar, subdivisions, sounds, a speed trainer and a gap click.
+- **Games:** Echo, Keep time and Speed burst, with your best scores kept.
+- **Polyrhythms and routines:** Two rhythms against each other, and practice routines that run themselves.
+- **Mixer:** Level, pan and tone for each part, with close, overhead and room mics, glue compression and room sound.
+- **Progress:** Minutes practised, hits, streaks and stars, kept on the phone.
+- **Backups:** Save everything to one file, with an optional weekly automatic copy to a folder you pick.
 
 ## Download the Drummer APK
 
